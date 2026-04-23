@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+*.egg-info/
+.dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Local databases / vector stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Generated artifacts
+generated_images/
+
+# Browser automation profiles / sessions (can contain cookies, tokens, history)
+linkedin_chrome_session/
+linkedin_session/
+linkedin_session_data/
+playwright_chrome_data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
